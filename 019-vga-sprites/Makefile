@@ -1,4 +1,4 @@
-TEST_CASE := vga-animated
+TEST_CASE := vga-sprites
 TOP := top_hedgehog
 #TOP := top_hourglass
 #TOP := top_tinyf_inline
