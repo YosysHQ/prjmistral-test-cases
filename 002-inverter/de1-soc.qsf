@@ -1,0 +1,3 @@
+# Terasic DE1-SoC
+set_location_assignment PIN_AA14 -to rst
+set_location_assignment PIN_V16  -to led
