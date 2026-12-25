@@ -1,0 +1,4 @@
+# Terasic DE1-SoC
+set_location_assignment PIN_AF14 -to clk
+set_location_assignment PIN_AC18 -to uart_tx
+set_location_assignment PIN_Y17  -to uart_rx

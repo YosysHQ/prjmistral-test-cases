@@ -10,11 +10,19 @@ When using [DE1-SoC Development and Education Kit](https://www.terasic.com.tw/cg
 export BOARD=de1-soc
 ```
 
+For examples using UART connect USB to serial adapter (3.3V) to GPIO 0 connector:
+
+![DE1-SoC UART wiring](images/wiring-de1-soc.svg)
+
 in case of using [DE10-Nano Development and Education Board](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=1046) board use:
 
 ```
 export BOARD=de10-nano
 ```
+
+For examples using UART connect USB to serial adapter (3.3V) to GPIO 0 connector:
+
+![DE10-Nano UART wiring](images/wiring-de10-nano.svg)
 
 For programming [openFPGALoader](https://github.com/trabucayre/openFPGALoader) is used, for using it with these boards you need to provide location to USB programmer firmware.
 

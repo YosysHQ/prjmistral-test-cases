@@ -1,0 +1,4 @@
+# Terasic DE10-Nano
+set_location_assignment PIN_V11 -to clk
+set_location_assignment PIN_V12 -to uart_tx
+set_location_assignment PIN_E8  -to uart_rx
