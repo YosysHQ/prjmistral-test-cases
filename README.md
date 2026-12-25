@@ -1,0 +1,30 @@
+# Project Mistral Test Cases
+
+Test cases to validate NextPnR implementation for Cyclone V FPGAs.
+
+Before running build with `make` command make sure you have mistral-cv and nextpnr-himbaechel in PATH.
+
+When using [DE1-SoC Development and Education Kit](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=836) board use:
+
+```
+export BOARD=de1-soc
+```
+
+in case of using [DE10-Nano Development and Education Board](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=1046) board use:
+
+```
+export BOARD=de10-nano
+```
+
+For programming [openFPGALoader](https://github.com/trabucayre/openFPGALoader) is used, for using it with these boards you need to provide location to USB programmer firmware.
+
+```
+export BLASTER_FIRMWARE=~/blaster_6810.hex
+```
+
+# License
+
+Code in Project Mistral Test Cases repository in licensed under the very permissive
+[ISC Licence](https://opensource.org/licenses/ISC) or in case of third party code can be under compatible license, and that is noted in file itself. A copy of license can be found in the [`COPYING`](COPYING) file.
+
+All new contributions must also be released under this license.

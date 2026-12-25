@@ -1,0 +1,9 @@
+# Yosys, nextpnr and mistral-cv
+*.log
+*.json
+*.bt
+*.rbf
+logs/
+# Setup file
+environment.sh
+*.pyc
