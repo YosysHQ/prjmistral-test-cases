@@ -1,0 +1,1 @@
+Tristate buffer test, using pin that have pull-up on board
