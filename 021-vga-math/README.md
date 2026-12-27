@@ -1,1 +1,1 @@
-Example based on https://github.com/trabucayre/GateMate_demos/blob/main/colorBarVGA
+Example based on https://github.com/projf/projf-explore/tree/main/maths/demo

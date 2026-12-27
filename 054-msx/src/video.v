@@ -167,7 +167,7 @@ module video (
 
   assign vga_hs = !(hc >= HA + HFP && hc < HA + HFP + HS);
   assign vga_vs = !(vc >= VA + VFP && vc < VA + VFP + VS);
-  assign vga_de = !(hc > HA || vc > VA);
+  assign vga_de = !(hc >= HA || vc >= VA);
 
   // Set x and y to screen pixel coordinates. x not valid in text mode
   wire [7:0] x = hc[9:1] - HB2;

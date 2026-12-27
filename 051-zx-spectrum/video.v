@@ -57,7 +57,7 @@ module video (
 
   assign vga_hs = !(hc >= HA + HFP && hc < HA + HFP + HS);
   assign vga_vs = !(vc >= VA + VFP && vc < VA + VFP + VS);
-  assign vga_de = !(hc > HA || vc > VA);
+  assign vga_de = !(hc >= HA || vc >= VA);
 
   wire [7:0] x = hc[9:1] - HB2;
   wire [7:0] y = vc[9:1] - VB2;

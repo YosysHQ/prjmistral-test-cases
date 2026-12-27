@@ -1,1 +1,1 @@
-Example based on https://github.com/projf/projf-explore/tree/main/demos/ad-astra
+Example based on https://github.com/trabucayre/GateMate_demos/tree/main/colorBarVGA
