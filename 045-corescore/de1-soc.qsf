@@ -1,0 +1,5 @@
+# Terasic DE1-SoC
+set_location_assignment PIN_AF14 -to i_clk
+set_location_assignment PIN_AA14 -to btn0
+set_location_assignment PIN_AC18 -to o_uart_tx
+set_location_assignment PIN_V16  -to q

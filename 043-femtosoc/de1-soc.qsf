@@ -1,0 +1,10 @@
+# Terasic DE1-SoC
+set_location_assignment PIN_AF14 -to pclk
+set_location_assignment PIN_AA14 -to RESET
+set_location_assignment PIN_AC18 -to TXD
+set_location_assignment PIN_Y17  -to RXD
+set_location_assignment PIN_V16  -to D1
+set_location_assignment PIN_W16  -to D2
+set_location_assignment PIN_V17  -to D3
+set_location_assignment PIN_V18  -to D4
+set_location_assignment PIN_W17  -to D5

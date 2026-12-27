@@ -1,0 +1,5 @@
+# Terasic DE10-Nano
+set_location_assignment PIN_V11  -to XCLK
+set_location_assignment PIN_AH17 -to XRES
+set_location_assignment PIN_V12  -to UART_TXD
+set_location_assignment PIN_E8   -to UART_RXD
