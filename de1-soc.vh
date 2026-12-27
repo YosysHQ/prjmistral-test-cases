@@ -12,3 +12,10 @@
     assign vga_blank_n = 1'b1; \
     assign vga_sync_n = 1'b0; \
     assign vga_low = 12'h000;
+
+// PS/2 keyboard connector
+`define PS2_PORTS \
+    input wire ps2_clk, \
+    input wire ps2_data,
+
+`define PS2_TIE_OFF
