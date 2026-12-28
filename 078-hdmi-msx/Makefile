@@ -1,7 +1,5 @@
 TEST_CASE := hdmi-msx
 TOP := msx
-# There are just two global clock buffers, so they are placed manually
-YOSYS_PARAM := -noclkbuf
 VERILOG_FILES := \
 	../lib/hdmi/hdmi_output.v \
 	../lib/mister/hdmi_config.sv \

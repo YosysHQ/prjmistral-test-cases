@@ -1,7 +1,5 @@
 TEST_CASE := zx_spectrum
 TOP := spectrum
-# There are just two global clock buffers, so they are placed manually
-YOSYS_PARAM := -noclkbuf
 VERILOG_FILES := \
 	spectrum.v \
 	video.v \

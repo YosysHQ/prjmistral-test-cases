@@ -58,9 +58,6 @@ module spectrum
     .clock_out(clk)
   );
 
-  wire cpuClockGlobal;
-  MISTRAL_CLKBUF cpu_clk_buf(.A(cpuClockEnable), .Q(cpuClockGlobal));
-
   `PS2_TIE_OFF
 
   assign cpuClock = clk;
@@ -87,7 +84,7 @@ module spectrum
   tv80n cpu1 (
     .reset_n(n_hard_reset),
     //.clk(cpuClock), // turbo mode 28MHz
-    .clk(cpuClockGlobal), // normal mode 3.5MHz
+    .clk(cpuClockEnable), // normal mode 3.5MHz
     .wait_n(~loading),
     .int_n(n_INT),
     .nmi_n(1'b1),

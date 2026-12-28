@@ -70,9 +70,6 @@ module coleco
     .clock_out(clk_vga)
   );
 
-  wire cpuClockGlobal;
-  MISTRAL_CLKBUF cpu_clk_buf(.A(cpuClockEnable), .Q(cpuClockGlobal));
-
   `PS2_TIE_OFF
   assign cpuClock = clk_vga;
 
@@ -102,7 +99,7 @@ module coleco
   tv80n cpu1 (
     .reset_n(n_hard_reset),
     //.clk(cpuClock), // turbo mode 28MHz
-    .clk(cpuClockGlobal), // normal mode 3.5MHz
+    .clk(cpuClockEnable), // normal mode 3.5MHz
     .wait_n(!extra_keys[0]),
     .int_n(1'b1),
     .nmi_n(n_int),

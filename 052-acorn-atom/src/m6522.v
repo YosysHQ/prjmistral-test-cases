@@ -83,7 +83,7 @@ module m6522
       output [7:0]     O_PB ,
       output [7:0]     O_PB_OE_L ,
 
-      (* clkbuf_inhibit *) input            I_P2_H , // high for phase 2 clock  ____////__
+      input            I_P2_H , // high for phase 2 clock  ____////__
       input            RESET_L ,
       input            ENA_4 , // clk enable
       input            CLK

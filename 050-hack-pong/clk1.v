@@ -15,5 +15,5 @@ module clk1 (
 		wr  <= (cnt == 5'd23);
 	end
 
-	MISTRAL_CLKBUF clk_buf(.A(clk), .Q(clock_out));
+	assign clock_out = clk;
 endmodule

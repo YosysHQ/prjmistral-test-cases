@@ -94,9 +94,6 @@ module msx
     .clock_out(clk_vga)
   );
 
-  wire cpuClockGlobal;
-  MISTRAL_CLKBUF cpu_clk_buf(.A(cpuClockEnable), .Q(cpuClockGlobal));
-
   `PS2_TIE_OFF
   `VGA_DAC(clk_vga)
   assign cpuClock = clk_vga;
@@ -124,7 +121,7 @@ module msx
   tv80n cpu1 (
     .reset_n(n_hard_reset),
     //.clk(cpuClock), // turbo mode 28MHz
-    .clk(cpuClockGlobal), // normal mode 3.5MHz
+    .clk(cpuClockEnable), // normal mode 3.5MHz
     .wait_n(!scroll),
     .int_n(n_int),
     .nmi_n(1'b1),
