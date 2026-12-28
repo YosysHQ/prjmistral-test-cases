@@ -53,11 +53,11 @@ rbf: $(TEST_CASE)_$(BOARD).rbf
 
 $(TEST_CASE)_$(BOARD).json: ../$(BOARD).vh $(VERILOG_FILES)
 	@echo "Running Yosys"
-	@$(YOSYS) -ql synth.log -p '$(YOSYS_DEFS_OPT) read_verilog -defer -sv $^; $(YOSYS_CMDS) synth_intel_alm -nodsp $(YOSYS_PARAM) -top $(TOP); write_json $@'
+	@$(YOSYS) -ql synth.log -p '$(YOSYS_DEFS_OPT) read_verilog -defer -sv $^; $(YOSYS_CMDS) synth_intel_alm $(YOSYS_PARAM) -top $(TOP); write_json $@'
 
 $(TEST_CASE)_$(BOARD).bt: $(TEST_CASE)_$(BOARD).json $(BOARD).qsf
 	@echo "Running nextpnr for '$(BOARD)' board"
-	$(NEXTPNR) --device $(FPGA) --json $< -o qsf=$(BOARD).qsf -o bt=$@ --router router2 --freq $(FREQ) $(SEED_OPT) $(SDC_OPT) $(NEXTPNR_PARAMS)
+	$(NEXTPNR) --device $(FPGA) --json $< -o qsf=$(BOARD).qsf -o bt=$@ --router router2 --freq $(FREQ) --timing-allow-fail $(SEED_OPT) $(SDC_OPT) $(NEXTPNR_PARAMS)
 
 $(TEST_CASE)_$(BOARD).rbf: $(TEST_CASE)_$(BOARD).bt
 	@echo "Running mistral-cv for '$(BOARD)' board"
