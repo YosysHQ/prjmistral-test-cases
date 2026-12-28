@@ -70,5 +70,8 @@ jtag: $(TEST_CASE)_$(BOARD).rbf
 clean:
 	@rm -f synth.log $(TEST_CASE)_*.json $(TEST_CASE)_*.bt $(TEST_CASE)_*.rbf
 
+force-nextpnr:
+	$(NEXTPNR) --device $(FPGA) --json $(TEST_CASE)_$(BOARD).json -o qsf=$(BOARD).qsf -o bt=../logs/$(TEST_CASE)_$(BOARD)_$(SEED).bt --router router2 --freq $(FREQ) $(SEED_OPT) $(SDC_OPT) $(NEXTPNR_PARAMS)
+
 .DELETE_ON_ERROR:
-.PHONY: all json nextpnr rbf jtag clean
+.PHONY: all json nextpnr force-nextpnr rbf jtag clean
