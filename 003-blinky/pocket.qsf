@@ -1,0 +1,3 @@
+# Analogue Pocket
+set_location_assignment PIN_V15 -to clk
+set_location_assignment PIN_AA8 -to led
