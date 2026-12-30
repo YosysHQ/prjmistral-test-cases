@@ -24,6 +24,12 @@ For examples using UART connect USB to serial adapter (3.3V) to GPIO 0 connector
 
 ![DE10-Nano UART wiring](images/wiring-de10-nano.svg)
 
+in case of using [QMTECH Cyclone V 5CEFA2F23 Core Board](https://github.com/ChinaQMTECH/QM_CYCLONE_V/tree/master/5CEFA2F23) use:
+
+```
+export BOARD=qmtech-core
+```
+
 For programming [openFPGALoader](https://github.com/trabucayre/openFPGALoader) is used, for using it with these boards you need to provide location to USB programmer firmware.
 
 ```

@@ -1,0 +1,3 @@
+# QMTECH Cyclone V 5CEFA2F23 Core Board
+set_location_assignment PIN_AB13 -to rst
+set_location_assignment PIN_D17  -to led

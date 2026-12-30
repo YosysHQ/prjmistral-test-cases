@@ -16,6 +16,10 @@ else ifeq ($(BOARD), de10-nano)
 FPGA = 5CSEBA6U23I7
 OFL_BOARD = -b de10nano
 FREQ ?= 50
+else ifeq ($(BOARD), qmtech-core)
+FPGA = 5CEFA2F23C8
+OFL_BOARD = -b qmtechCycloneV -c usb-blaster
+FREQ ?= 50
 else
 $(error Unknown board '$(BOARD)')
 endif

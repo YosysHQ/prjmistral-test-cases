@@ -1,0 +1,1 @@
+`define BOARD_FREQ 50000000
