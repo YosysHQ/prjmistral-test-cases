@@ -65,6 +65,13 @@ module sdram #(
 	output     [12:0] DRAM_ADDR
 );
 
+// Address of last burst in first chip, 32MB chips have one column bit less
+`ifdef SDRAM_32MB
+localparam CHIP_BITS = 22;
+`else
+localparam CHIP_BITS = 23;
+`endif
+
 reg [12:0] sdaddr, sdaddr2;
 reg  [1:0] ba, ba2;
 reg  [2:0] cmd, cmd2;
@@ -238,7 +245,7 @@ always @ (posedge clk) begin
 				end
 
 			7: begin
-					if(chip == 1 ? &addr[22:0] : &addr[23:0]) done3 <= 1;
+					if(chip == 1 ? &addr[CHIP_BITS-1:0] : &addr[23:0]) done3 <= 1;
 					rd <= (cas_cmd == CMD_READ);
 					if(done3) done2 <= 1;
 				end

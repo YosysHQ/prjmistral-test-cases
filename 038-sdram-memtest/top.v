@@ -40,7 +40,9 @@ end
 // 0 - both chips, 1 - first, 2 - second
 reg  [1:0] chip = 1;
 wire       next_chip = key_r[1] & ~key_d[1];
+`ifndef SDRAM_32MB // there is only one chip
 always @(posedge clk) if (next_chip) chip <= (chip == 2) ? 2'd0 : chip + 1'd1;
+`endif
 
 wire restart = key_r[0] | next_chip;
 
