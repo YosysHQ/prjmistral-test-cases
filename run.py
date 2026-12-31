@@ -42,6 +42,8 @@ def run(base_dir, test, freq):
             start_time = time.time()
             board = "de10-nano"
             if not os.path.exists(os.path.join(base_dir,dir,"de10-nano.qsf")):
+                board = "mister"
+            if not os.path.exists(os.path.join(base_dir,dir,f"{board}.qsf")):
                 board = "de1-soc"
             try:
                 result = subprocess.run(

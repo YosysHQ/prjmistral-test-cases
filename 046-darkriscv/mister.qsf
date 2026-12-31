@@ -1,0 +1,5 @@
+# Terasic DE10-Nano with MiSTer I/O board, UART is on User I/O port
+set_location_assignment PIN_V11  -to XCLK
+set_location_assignment PIN_AH17 -to XRES
+set_location_assignment PIN_AH9  -to UART_TXD
+set_location_assignment PIN_AG11 -to UART_RXD

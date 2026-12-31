@@ -24,6 +24,17 @@ For examples using UART connect USB to serial adapter (3.3V) to GPIO 0 connector
 
 ![DE10-Nano UART wiring](images/wiring-de10-nano.svg)
 
+in case of using DE10-Nano with [MiSTer](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki) analog I/O board use:
+
+```
+export BOARD=mister
+```
+
+This is needed for all VGA examples. For examples using UART connect USB to serial adapter (3.3V) to User I/O port, by using a USB-A breakout.
+This port only looks like USB, it is wired directly to FPGA pins:
+
+![DE10-Nano User I/O port UART wiring](images/wiring-de10-nano-user-port.svg)
+
 in case of using [QMTECH Cyclone V 5CEFA2F23 Core Board](https://github.com/ChinaQMTECH/QM_CYCLONE_V/tree/master/5CEFA2F23) use:
 
 ```
