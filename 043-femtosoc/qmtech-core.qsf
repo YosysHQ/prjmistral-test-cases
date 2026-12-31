@@ -1,0 +1,11 @@
+# QMTECH Cyclone V 5CEFA2F23 Core Board with RP2040 daughterboard
+# There is only one LED on board, others are on PMOD connector J11
+set_location_assignment PIN_M9   -to pclk
+set_location_assignment PIN_AB13 -to RESET
+set_location_assignment PIN_L1   -to TXD
+set_location_assignment PIN_L2   -to RXD
+set_location_assignment PIN_D17  -to D1
+set_location_assignment PIN_AA2  -to D2
+set_location_assignment PIN_Y3   -to D3
+set_location_assignment PIN_U1   -to D4
+set_location_assignment PIN_N1   -to D5

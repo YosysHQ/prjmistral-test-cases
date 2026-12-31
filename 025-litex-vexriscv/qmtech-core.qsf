@@ -1,0 +1,13 @@
+# QMTECH Cyclone V 5CEFA2F23 Core Board with RP2040 daughterboard
+set_location_assignment PIN_M9   -to clk
+set_location_assignment PIN_L1   -to serial_tx
+set_location_assignment PIN_L2   -to serial_rx
+set_location_assignment PIN_A10  -to led[0]
+set_location_assignment PIN_A9   -to led[1]
+set_location_assignment PIN_A8   -to led[2]
+set_location_assignment PIN_A7   -to led[3]
+set_location_assignment PIN_B7   -to led[4]
+set_location_assignment PIN_B5   -to led[5]
+set_location_assignment PIN_G8   -to led[6]
+set_location_assignment PIN_D17  -to led[7]
+set_location_assignment PIN_AB13 -to rst_n
