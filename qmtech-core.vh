@@ -10,9 +10,11 @@
 // There is one 32MB SDRAM chip on core board, with 9 column bits
 `define SDRAM_32MB
 
-// There is no PS/2 connector, keyboard is never sending anything
-`define PS2_PORTS
+// Digilent PS/2 PMOD is on bottom row of connector J11
+`define PS2_KEYBOARD
 
-`define PS2_TIE_OFF \
-    wire ps2_clk = 1'b1; \
-    wire ps2_data = 1'b1;
+`define PS2_PORTS \
+    input wire ps2_clk, \
+    input wire ps2_data,
+
+`define PS2_TIE_OFF

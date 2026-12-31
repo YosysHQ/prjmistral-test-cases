@@ -108,7 +108,11 @@ pll pll_inst (
 
         .ps2_clk(ps2_clk),
         .ps2_din(ps2_data),
-        .ps2_select(1'b0),
+`ifdef PS2_KEYBOARD
+        .ps2_select(1'b1),
+`else
+        .ps2_select(1'b0),  // using UART
+`endif
 
         .vga_h_sync(o_hsync),
         .vga_v_sync(o_vsync),

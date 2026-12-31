@@ -6,7 +6,7 @@ module galaksija_keyboard(
     output reg   key_out
 );
 
-reg [63:0]keys;
+reg [63:0]keys = ~64'h0;
 
 wire pressed    = ps2_key[9];
 wire [8:0] code = ps2_key[8:0];

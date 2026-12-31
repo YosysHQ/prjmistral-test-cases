@@ -20,3 +20,6 @@ set_location_assignment PIN_N16  -to vga_low[0]
 set_location_assignment PIN_L17  -to vga_low[1]
 set_location_assignment PIN_L22  -to vga_low[2]
 set_location_assignment PIN_M18  -to vga_low[3]
+# Digilent PS/2 PMOD is on bottom row of connector J11
+set_location_assignment PIN_U2   -to ps2_clk
+set_location_assignment PIN_AA1  -to ps2_data
